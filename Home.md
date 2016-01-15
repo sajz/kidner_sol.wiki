@@ -29,7 +29,7 @@ The **front end** and **blockchain smart contracts** described below were develo
 
 ## **Front End**
 
-#### _Filling the **Certificate**_
+#### Filling the **Certificate**
 Donor, Patient and Doctor meet at the Doctor's office. They are connected through the doctor's computer on the hospital VPN with direct access to the hospital database, so it’s secured.
 They will, each at a time, sign a certificate that states 3 things:
 + **Donor** is willing to **give** a kidney 
