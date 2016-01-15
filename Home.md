@@ -41,7 +41,7 @@ The important thing is that during this process, the Doctor fills the form of it
 
 _Example : birth_date, bloodtype and antigens._
 
-add image 1
+<a href="http://uprapide.com/image/1070069-1-certledger-screenshot" target="_blank"><img src="http://uprapide.com/images/invite/1-certledger-screenshot.png" border="0" alt="Image hébergée par http://uprapide.com/" /></a>
 
 #### Success! It's on the Blockchain
 
