@@ -9,7 +9,7 @@ _“Kidner is a platform that helps people in finding match for kidney exchange.
 **Alice has kidney problems**: she needs a transplant. 
 Luckily, Bob is willing to give her one of his kidneys, but the problem is that Alice and Bob are not a match from a medical perspective.
 Carol has kidney problems too, she needs a transplant and Dave is willing to give her one of his kidneys. But same problem: they are not a match.
-However, Carol and Bob are a match and Alice and Dave too! **Each pair can help the other.**
+However, Carol and Bob are a match and Alice and Dave too! **Each pair can help the other, let's swap!**
 
 # **The Importance**
 
