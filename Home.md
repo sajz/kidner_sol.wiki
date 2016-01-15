@@ -6,20 +6,20 @@
 
 # **The Problem**
 
-Alice has kidney problems: she needs a transplant. 
-Luckily, Bob will give her one of his kidneys, but the problem is they are not a match from a medical perspective.
+**Alice has kidney problems**: she needs a transplant. 
+Luckily, Bob is willing to give her one of his kidneys, but the problem is that Alice and Bob are not a match from a medical perspective.
 Carol has kidney problems too, she needs a transplant and Dave is willing to give her one of his kidneys. But same problem: they are not a match.
-However, Carol and Bob are a match and Alice and Dave too. **Each pair can help the other.**
+However, Carol and Bob are a match and Alice and Dave too! **Each pair can help the other.**
 
 # **The Importance**
 
-Being on dialysis is terrible and expensive.About $60 billion is spent in the US each year on kidney healthcare. 28% of Medicares budget.
-101 thousand Americans are on the transplant list with around 20 dying per day because they do not get a transplant. Transplants are overall much cheaper than ongoing dialysis.
-That is just the US it is a world wide problem. And the US is one of the better countries at it.
+Being on **dialysis is terrible **and **expensive**.About **60 billion** is spent in the US each year on kidney healthcare. 28% of Medicares budget. [Take a look at these [numbers](http://mcdermott.house.gov/index.php?option=com_content&view=article&id=381&Itemid=62), it speaks for itslef]
+101 thousand Americans are on the transplant list with around **20 dying per day** because they do not get a transplant. **Transplants are overall much cheaper than ongoing dialysis.**
+That is _just_ the US, but it is a **real worldwide problem**. And the US is one of the better countries at it.
 
 # **The Blockchain**
 
-There was a blockchain hackathon in Dublin. And we decided to form a team around the idea of a Kidney Pair Exchange Pool. Enough people understood that this was designed to be an altruistic system and the idea got enough support for me to form a team.
+Dublin hosted the first european [Blockchain Hackathon ](https://blockchain-hackathon.com/)! And we decided to form a team around the idea of a Kidney Pair Exchange Pool. Enough people understood that this was designed to be an altruistic system and the idea got enough support for me to form a team.
 The blockchain is a distributed database with no central authority. Past blocks in the chain cannot be modified. The front end and blockchain smart contracts described below were developed by me and the team who joined me over the course of this weekend.
 
 # **The Solution**
