@@ -2,7 +2,7 @@
 ***
 
 
-<center>_“Kidner is a platform that helps people finding match for kidney exchange. It's a global database, Blockchain-based, and secured with cryptographic tools.”_ </center>
+_“Kidner is a platform that helps people finding match for kidney exchange. It's a global database, Blockchain-based, and secured with cryptographic tools.”_ 
 
 # **The Problem**
 
@@ -93,7 +93,7 @@ In a weekend we learned enough on Ethereum to make a **proof of concept** on how
 
 For the solution to be efficient and **show its full potential**, a **bootstrap stage** is mandatory which is why we want to **work on the topic with hospitals** in a crossborder fashion and include the Doctors and Patients with kidney disease in the thinking process.
 
-**In fact, it is a virtous circle !**
+**In fact, it is a virtuous circle !**
 If we have more **hospitals** in the network we will have a more **decentralized blockchain**, also we will build a **larger kidney pairs pool** and we will be able to **find more matches**!
 
 
