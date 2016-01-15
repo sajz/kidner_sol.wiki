@@ -1,7 +1,8 @@
 # Kidner Solution
 
+<center>_“Kidner is a platform that helps people finding match for kidney exchange. It's a global database, Blockchain-based, and secured with cryptographic tools.”_ </center>
 
-<b><h1>The Problem</h1></b>
+# **The Problem**
 
 Alice has kidney problems. She needs a transplant. Bob will give her one of his kidneys. But they are not a match.
 Clare has kidney problems. She needs a transplant. David will give her one of his kidneys. But they are not a match.
@@ -56,6 +57,6 @@ In a weekend hackathon we learned enough Ethereum tech to  make a proof of conce
 
 The aim of this is to allow the pool of potential matches to be increased. Including across borders in a way that does not require trust in a centralised authority.
 
-There was a nice writeup about our app in the Dublin Globe "Block Party: Europe’s Biggest Blockchain Hackathon" [See Here].
+There was a nice writeup about our app in the Dublin Globe "Block Party: Europe’s Biggest Blockchain Hackathon" <a href="http://www.dublinglobe.com/ecosystem/block-party-dublins-blockchain-bonanza">[See Here]</a>.
 
 
