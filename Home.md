@@ -107,5 +107,5 @@ You will find all the **team members**:
 *     [Liam Creagh](http://www.linkedin.com/profile/view?id=AAUAAA10zaIBkw2ny_SmzyMixzNl6kVbefosCic&trk=groups-post-b-author)
 *     [Stijn Sibiet](https://www.linkedin.com/profile/view?id=AAgAAAvvVVMB7tmCdT7oqZOLQbTqyMvBEoXdXQY&authType=name&authToken=gn5m&goback=%2Eanb_8436133_*2_*1_*1_*1_*1_*1)
 *     [James Parfet](https://www.linkedin.com/profile/view?id=AAgAABPGeG8BFiMkMZHkRWaBSaSbJae_7EPeso8&authType=name&authToken=Iz1R&goback=%2Eanb_8436133_*2_*1_*1_*1_*1_*1)
-*     [Clodagh McCarthy Luddy](https://ie.linkedin.com/in/clodaghml/fr)
+*     [Clodagh McCarthy Luddy](https://www.linkedin.com/in/clodaghml?authType=NAME_SEARCH&authToken=k-og&locale=fr_FR&trk=tyah&trkInfo=clickedVertical%3Amynetwork%2CentityType%3AentityHistoryName%2CclickedEntityId%3Amynetwork_161494076%2Cidx%3A0)
 *     [Sajida Zouarhi](http://www.linkedin.com/profile/view?id=AAUAAAcL2MQBar6BRc18kudri7DluoBaiYUzL2s)
