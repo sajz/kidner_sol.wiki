@@ -25,7 +25,7 @@ The blockchain is a distributed database with no central authority. Past blocks 
 
 A Doctor, Recipient and Donor enter their details into the system. These are medical information. Information needed for matching like age, bloodtype and antigens. And public and private keys.
 
-Inline images 1
+
 
 
 At the end of the process you get a certificate that the patient can find on the Ethereum blockchain. Alvin Roth says that private hospitals in the US sometimes keep easy to match recipients off the national kidney database to prevent having to share income with another hospital where another kidney pair attend.
