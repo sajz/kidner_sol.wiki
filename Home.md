@@ -80,7 +80,7 @@ The Blockchain doesn't lie.
 
 add image 4
 
-#### Last step - Disclosure
+#### Last step -> Disclosure
 Once the match is found by the matching algorithm, the news is shared with the Doctor of each pair (let's say Alice&Bob DoctorX on one hand, and Carol&Dave DoctorY on the other hand) and contact details are given.
 This way the doctors can call or email each other and arrange a swap in a very similar way to how it takes place today.
 
@@ -89,7 +89,7 @@ This way the doctors can call or email each other and arrange a swap in a very s
 
 
 
-# **Result**
+# **To Sum Up**
 
 In a weekend we learned enough on Ethereum to make a **proof of concept** on how to add data to a blockchain in a secure way and run a matching algorithm with a Smart Contract. 
 
@@ -98,6 +98,6 @@ For the solution to be efficient and **show its full potential**, a **bootstrap 
 **In fact, the more hospitals are in the network, the more decentralized the blockchain will be, the more large the kidney pair pool will be and the more matches we will find! It is totally a virtuous circle.**
 
 
-There was a nice writeup about our app in the Dublin Globe "Block Party: Europe’s Biggest Blockchain Hackathon" <a href="http://www.dublinglobe.com/ecosystem/block-party-dublins-blockchain-bonanza">[See Here]</a>.
+There was a nice article about our project in the **Dublin Globe**: "Block Party: Europe’s Biggest Blockchain Hackathon" <a href="http://www.dublinglobe.com/ecosystem/block-party-dublins-blockchain-bonanza">[See Here]</a>.
 
-
+You can also join the group linkedin of the Kidner Project -> [here](https://www.linkedin.com/grps/Kidner-8436133/about?).
