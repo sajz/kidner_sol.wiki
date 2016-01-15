@@ -32,13 +32,13 @@ The **front end** and **blockchain smart contracts** described below were develo
 ### _Filling the **Certificate**_
 Donor, Patient and Doctor meet at the Doctor's office. They are connected through the doctor's computer on the hospital VPN with direct access to the hospital database, so it’s secured.
 They will, each at a time, sign a certificate that states 3 things:
-* **Donor **is willing to **give **a kidney 
-* **Patient **is willing to **accept **the kidney
-* Doctor agreed that Patient **health is okay **and that it is ok for him to have a transplant & Donor health is okay and it’s ok for him to give a kidney.
-**Public and Private **keys are generated as a pair for each of them to **sign the certificate **(multisig). 
++ **Donor** is willing to **give** a kidney 
++ **Patient** is willing to **accept** the kidney
++ **Doctor** agreed that Patient **health is okay** and that it is ok for him to have a transplant & Donor health is okay and it’s ok for him to give a kidney.
+**Public and Private keys** are generated as a pair for each of them to **sign the certificate** (multisig). 
 
 The important thing is that during this process, the Doctor fills the form of its patients with the **medical information** that is needed for **matching** directly through our interface.
-_Example :birth_date_, bloodtype and antigens._
+_Example : birth_date, bloodtype and antigens._
 
 add image 1
 
