@@ -2,7 +2,7 @@
 ***
 
 
-_“Kidner is a platform that helps people finding match for kidney exchange. It's a global database, Blockchain-based, and secured with cryptographic tools.”_ 
+_“Kidner is a platform that helps people in finding match for kidney exchange. It's a global database, Blockchain-based, and secured with cryptographic tools.”_ 
 
 # **The Problem**
 
