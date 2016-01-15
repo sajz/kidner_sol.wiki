@@ -106,6 +106,6 @@ You will find all the **team members**:
 *     [Maurício Ferreira da Silva](https://www.linkedin.com/profile/view?id=AAgAABSdJp0B0IlAEWU772JbHC8NQ4k7L4o1Hh4&authType=name&authToken=dvPw&goback=%2Eanb_8436133_*2_*1_*1_*1_*1_*1)
 *     [Liam Creagh](http://www.linkedin.com/profile/view?id=AAUAAA10zaIBkw2ny_SmzyMixzNl6kVbefosCic&trk=groups-post-b-author)
 *     [Stijn Sibiet](https://www.linkedin.com/profile/view?id=AAgAAAvvVVMB7tmCdT7oqZOLQbTqyMvBEoXdXQY&authType=name&authToken=gn5m&goback=%2Eanb_8436133_*2_*1_*1_*1_*1_*1)
-*     James Parfet
-*     Clodagh McCarthy Luddy
-*     (Sajida Zouarhi](http://www.linkedin.com/profile/view?id=AAUAAAcL2MQBar6BRc18kudri7DluoBaiYUzL2s)
+*     [James Parfet](https://www.linkedin.com/profile/view?id=AAgAABPGeG8BFiMkMZHkRWaBSaSbJae_7EPeso8&authType=name&authToken=Iz1R&goback=%2Eanb_8436133_*2_*1_*1_*1_*1_*1)
+*     [Clodagh McCarthy Luddy](https://ie.linkedin.com/in/clodaghml/fr)
+*     [Sajida Zouarhi](http://www.linkedin.com/profile/view?id=AAUAAAcL2MQBar6BRc18kudri7DluoBaiYUzL2s)
