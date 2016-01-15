@@ -13,36 +13,56 @@ However, Carol and Bob are a match and Alice and Dave too! **Each pair can help 
 
 # **The Importance**
 
-Being on **dialysis is terrible **and **expensive**.About **60 billion** is spent in the US each year on kidney healthcare. 28% of Medicares budget. [Take a look at these [numbers](http://mcdermott.house.gov/index.php?option=com_content&view=article&id=381&Itemid=62), it speaks for itslef]
+Being on **dialysis is terrible **and **expensive**.About **60 billion** is spent in the US each year on kidney healthcare. 28% of Medicares budget. **[Take a look at these striking [numbers](http://mcdermott.house.gov/index.php?option=com_content&view=article&id=381&Itemid=62)]**
 101 thousand Americans are on the transplant list with around **20 dying per day** because they do not get a transplant. **Transplants are overall much cheaper than ongoing dialysis.**
 That is _just_ the US, but it is a **real worldwide problem**. And the US is one of the better countries at it.
 
 # **The Blockchain**
 
-Dublin hosted the first european [Blockchain Hackathon ](https://blockchain-hackathon.com/)! And we decided to form a team around the idea of a Kidney Pair Exchange Pool. Enough people understood that this was designed to be an altruistic system and the idea got enough support for me to form a team.
-The blockchain is a distributed database with no central authority. Past blocks in the chain cannot be modified. The front end and blockchain smart contracts described below were developed by me and the team who joined me over the course of this weekend.
+Dublin hosted the first european [Blockchain Hackathon](https://blockchain-hackathon.com/)! 
+We decided to form a team around the idea of a **Kidney Pair Exchange Pool** that was brought by one of us (@DavidCurran). Enough people understood that this was designed to be an **altruistic system **and the idea got enough support to form a motivated team around it.
+
+The blockchain is a distributed database with **[no central authority](http://www.economist.com/news/leaders/21677198-technology-behind-bitcoin-could-transform-how-economy-works-trust-machine)**. Past blocks in the chain cannot be modified: when something is stored on the blockchain, it stays there **forever**. 
+The **front end** and **blockchain smart contracts** described below were developed by our team over the course of this weekend.
 
 # **The Solution**
 
 ## **Front End**
 
-A Doctor, Recipient and Donor enter their details into the system. These are medical information. Information needed for matching like age, bloodtype and antigens. And public and private keys.
+### _Filling the **Certificate**_
+Donor, Patient and Doctor meet at the Doctor's office. They are connected through the doctor's computer on the hospital VPN with direct access to the hospital database, so it’s secured.
+They will, each at a time, sign a certificate that states 3 things:
+* **Donor **is willing to **give **a kidney 
+* **Patient **is willing to **accept **the kidney
+* Doctor agreed that Patient **health is okay **and that it is ok for him to have a transplant & Donor health is okay and it’s ok for him to give a kidney.
+**Public and Private **keys are generated as a pair for each of them to **sign the certificate **(multisig). 
+
+The important thing is that during this process, the Doctor fills the form of its patients with the **medical information** that is needed for **matching** directly through our interface.
+_Example :birth_date_, bloodtype and antigens._
 
 add image 1
 
+### _ Success! The **Certificate has been issued** on the Blockchain_
+At the end of the process, the certificate is issued and can be found at its **address **on the **Ethereum blockchain**. 
+**[Alvin Roth](http://www.amazon.co.uk/Who-Gets-What-Hidden-Matchmaking/dp/000752076X)** says that private hospitals in the US sometimes keep _easy-to-match_ recipients off the national kidney database to prevent having to share income with another hospital where another kidney pair attend. This is from a patient perspective really absud because these "easy-to-match" recipients will now have to wait for this match that benefit to hospital.
 
-At the end of the process you get a certificate that the patient can find on the Ethereum blockchain. Alvin Roth says that private hospitals in the US sometimes keep easy to match recipients off the national kidney database to prevent having to share income with another hospital where another kidney pair attend.
+Our solution also aims at more fairness and preventing those kind of bad practices.
 
 add image 2
 
 
-## **Back End**
+## **Back End & Blockchain**
 
-No unencrypted personal information enters the blockchain. The doctor, recipient and donor information is encrypted on the doctors desktop computer and is loaded onto the blockchain as a smart contract certificate in that form. We used Ethereum as our blockchain because of the smart contracts that can be run on it.
-
+The doctor, recipient and donor information is encrypted on the doctor's desktop computer (in the hospital).
+**All the medical information that enters the Blockchain is heavily encrypted**.
+It makes it **impossible** for a person to look at the Certificate's data on the blockchain and understand what it means (bloodtype, antigens etc.) _while _making it **possible **for our **Smart Contract to find matches**! 
+No third party accesses to the data, there is no **jumping the queue **or anything. 
+The process is automated and autonomously done by the matching algorithm.
+This "trick" is allowed by **cryptographic encryption techniques**.
 
 add image 3
 
+### The Matching Algorithm
 We then made another smart contract to check for matching certificates in the blockchain. The comparison is done between encrypted data. At the moment the encryption is naive,  we did not implement full homomorphic encryption given the time constraints.
 
 The use of blockchain technology here allows people to see that the matching mechanism is transparent. And discourages queue jumping as when people entered the chain is unfalsifiable.
