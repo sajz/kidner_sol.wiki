@@ -60,8 +60,8 @@ We used [Ethereum](https://www.ethereum.org/) platform for the blockchain infras
 
 The doctor, recipient and donor information is encrypted on the doctor's desktop computer (in the hospital).
 **All the medical information that enters the Blockchain is heavily encrypted**.
-It makes it **impossible** for a person to look at the Certificate's data on the blockchain and understand what it means (bloodtype, antigens etc.) _while_ making it **possible **for our **Smart Contract to find matches**! 
-No third party accesses to the data, there is no **jumping the queue **or anything. 
+It makes it **impossible** for a person to look at the Certificate's data on the blockchain and understand what it means (bloodtype, antigens etc.) _while_ making it **possible** for our **Smart Contract to find matches**! 
+No third party accesses to the data, there is no **jumping the queue** or anything. 
 The process is automated and autonomously done by the matching algorithm.
 This "trick" is allowed by **cryptographic encryption techniques**.
 
@@ -72,8 +72,8 @@ Our Smart Contract is able to do the comparison between 2 encrypted certificates
 At the moment the encryption is naive -given the time constraints of the Hackathon- but we are presently working on **integrating homomorphic encryption**.
 
 Blockchain technology allows people to see that the **matching mechanism is transparent**. 
-It gives people a **non-repudiable proof **that their file was there before another and that they have priority for a transplant.
-Also they have a real **knowledge **of what is going on with their file. They can ask their doctor to launch a "search for a match" and if the answer is Yes, there is no way (for the hospital or anyone) to claim the opposit statement, and if it's No, then the patient know that he will have to wait for a **real reason** (not for the benefit of others). 
+It gives people a **non-repudiable proof** that their file was there before another and that they have priority for a transplant.
+Also they have a real **knowledge** of what is going on with their file. They can ask their doctor to launch a "search for a match" and if the answer is Yes, there is no way (for the hospital or anyone) to claim the opposit statement, and if it's No, then the patient know that he will have to wait for a **real reason** (not for the benefit of others). 
 The Blockchain doesn't lie.
 
 <a href="http://uprapide.com/image/1070072-4-result" target="_blank"><img src="http://uprapide.com/images/invite/4-result.png" border="0" alt="Image hébergée par http://uprapide.com/" /></a>
