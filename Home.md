@@ -38,6 +38,7 @@ They will, each at a time, sign a certificate that states 3 things:
 **Public and Private keys** are generated as a pair for each of them to **sign the certificate** (multisig). 
 
 The important thing is that during this process, the Doctor fills the form of its patients with the **medical information** that is needed for **matching** directly through our interface.
+
 _Example : birth_date, bloodtype and antigens._
 
 add image 1
@@ -62,7 +63,7 @@ This "trick" is allowed by **cryptographic encryption techniques**.
 
 add image 3
 
-### The Matching Algorithm
+_### The **Matching Algorithm**_
 We then made another smart contract to check for matching certificates in the blockchain. The comparison is done between encrypted data. At the moment the encryption is naive,  we did not implement full homomorphic encryption given the time constraints.
 
 The use of blockchain technology here allows people to see that the matching mechanism is transparent. And discourages queue jumping as when people entered the chain is unfalsifiable.
