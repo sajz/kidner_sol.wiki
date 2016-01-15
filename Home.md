@@ -43,7 +43,7 @@ _Example : birth_date, bloodtype and antigens._
 
 add image 1
 
-### _ Success! The **Certificate has been issued** on the Blockchain_
+### _Success! The **Certificate has been issued** on the Blockchain_
 At the end of the process, the certificate is issued and can be found at its **address **on the **Ethereum blockchain**. 
 **[Alvin Roth](http://www.amazon.co.uk/Who-Gets-What-Hidden-Matchmaking/dp/000752076X)** says that private hospitals in the US sometimes keep _easy-to-match_ recipients off the national kidney database to prevent having to share income with another hospital where another kidney pair attend. This is from a patient perspective really absud because these "easy-to-match" recipients will now have to wait for this match that benefit to hospital.
 
@@ -63,7 +63,7 @@ This "trick" is allowed by **cryptographic encryption techniques**.
 
 add image 3
 
-_### The **Matching Algorithm**_
+### _The **Matching Algorithm**_
 We then made another smart contract to check for matching certificates in the blockchain. The comparison is done between encrypted data. At the moment the encryption is naive,  we did not implement full homomorphic encryption given the time constraints.
 
 The use of blockchain technology here allows people to see that the matching mechanism is transparent. And discourages queue jumping as when people entered the chain is unfalsifiable.
