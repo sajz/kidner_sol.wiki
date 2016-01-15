@@ -98,4 +98,13 @@ For the solution to be efficient and **show its full potential**, a **bootstrap 
 
 There was a nice article about our project in the **Dublin Globe**: "Block Party: Europe’s Biggest Blockchain Hackathon" <a href="http://www.dublinglobe.com/ecosystem/block-party-dublins-blockchain-bonanza">[See Here]</a>.
 
-You can also join the group linkedin of the Kidner Project -> [here](https://www.linkedin.com/grps/Kidner-8436133/about?).
+You can also join the **group linkedin**of the Kidner Project -> [here](https://www.linkedin.com/grps/Kidner-8436133/about?).
+You will find all the **team members**:
+*     Marius Avram
+*     David Curran
+*     Maurício Ferreira da Silva
+*     Liam Creagh
+*     Stijn Sibiet
+*     James Parfet
+*     Clodagh McCarthy Luddy
+*     Sajida Zouarhi
