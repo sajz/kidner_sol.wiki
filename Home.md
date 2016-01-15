@@ -91,9 +91,10 @@ This way the doctors can call or email each other and arrange a swap in a very s
 
 In a weekend we learned enough on Ethereum to make a **proof of concept** on how to add data to a blockchain in a secure way and run a matching algorithm with a Smart Contract. 
 
-For the solution to be efficient and **show its full potential**, a **bootstrap stage** is mandatory which is why we want to **work on the topic with hospitals** in a crossborder fashion and include the Doctors and Patient with kidney disease in the thinking process.
+For the solution to be efficient and **show its full potential**, a **bootstrap stage** is mandatory which is why we want to **work on the topic with hospitals** in a crossborder fashion and include the Doctors and Patients with kidney disease in the thinking process.
 
-**In fact, the more hospitals are in the network, the more decentralized the blockchain will be, the more large the kidney pair pool will be and the more matches we will find! It is totally a virtuous circle.**
+**In fact, it is a virtous circle !**
+If we have more **hospitals** in the network we will have a more **decentralized blockchain**, also we will build a **larger kidney pairs pool** and we will be able to **find more matches**!
 
 
 There was a nice article about our project in the **Dublin Globe**: "Block Party: Europe’s Biggest Blockchain Hackathon" <a href="http://www.dublinglobe.com/ecosystem/block-party-dublins-blockchain-bonanza">[See Here]</a>.
