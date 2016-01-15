@@ -29,7 +29,7 @@ The **front end** and **blockchain smart contracts** described below were develo
 
 ## **Front End**
 
-#### Filling the **Certificate**
+#### Filling the Certificate
 Donor, Patient and Doctor meet at the Doctor's office. They are connected through the doctor's computer on the hospital VPN with direct access to the hospital database, so it’s secured.
 They will, each at a time, sign a certificate that states 3 things:
 + **Donor** is willing to **give** a kidney 
@@ -43,11 +43,12 @@ _Example : birth_date, bloodtype and antigens._
 
 add image 1
 
-### _Success! The **Certificate has been issued** on the Blockchain_
+#### Success! It's on the Blockchain
 At the end of the process, the certificate is issued and can be found at its **address **on the **Ethereum blockchain**. 
 **[Alvin Roth](http://www.amazon.co.uk/Who-Gets-What-Hidden-Matchmaking/dp/000752076X)** says that private hospitals in the US sometimes keep _easy-to-match_ recipients off the national kidney database to prevent having to share income with another hospital where another kidney pair attend. This is from a patient perspective really absud because these "easy-to-match" recipients will now have to wait for this match that benefit to hospital.
 
-Our solution also aims at more fairness and preventing those kind of bad practices.
+It is important to prevent those inequities and to aim at **more fairness** and **more efficiency** for all.
+It is what Kidner is about.
 
 add image 2
 
@@ -56,23 +57,32 @@ add image 2
 
 The doctor, recipient and donor information is encrypted on the doctor's desktop computer (in the hospital).
 **All the medical information that enters the Blockchain is heavily encrypted**.
-It makes it **impossible** for a person to look at the Certificate's data on the blockchain and understand what it means (bloodtype, antigens etc.) _while _making it **possible **for our **Smart Contract to find matches**! 
+It makes it **impossible** for a person to look at the Certificate's data on the blockchain and understand what it means (bloodtype, antigens etc.) _while_ making it **possible **for our **Smart Contract to find matches**! 
 No third party accesses to the data, there is no **jumping the queue **or anything. 
 The process is automated and autonomously done by the matching algorithm.
 This "trick" is allowed by **cryptographic encryption techniques**.
 
 add image 3
 
-### _The **Matching Algorithm**_
-We then made another smart contract to check for matching certificates in the blockchain. The comparison is done between encrypted data. At the moment the encryption is naive,  we did not implement full homomorphic encryption given the time constraints.
+#### The Matching Algorithm
+Our Smart Contract is able to do the comparison between 2 encrypted certificates to see if they match.
+At the moment the encryption is naive -given the time constraints of the Hackathon- but we are presently working on **integrating homomorphic encryption**.
 
-The use of blockchain technology here allows people to see that the matching mechanism is transparent. And discourages queue jumping as when people entered the chain is unfalsifiable.
+Blockchain technology allows people to see that the **matching mechanism is transparent**. 
+It gives people a **non-repudiable proof **that their file was there before another and that they have priority for a transplant.
+Also they have a real **knowledge **of what is going on with their file. They can ask their doctor to launch a "search for a match" and if the answer is Yes, there is no way (for the hospital or anyone) to claim the opposit statement, and if it's No, then the patient know that he will have to wait for a **real reason** (not for the benefit of others). 
+The Blockchain doesn't lie.
 
 add image 4
 
+#### Last step - Disclosure
+Once the match is found by the matching algorithm, the news is shared with the Doctor of each pair (let's say Alice&Bob DoctorX on one hand, and Carol&Dave DoctorY on the other hand) and contact details are given.
+This way the doctors can call or email each other and arrange a swap in a very similar way to how it takes place today.
 
-Once the match is made the matching certificate is shared and contact details given. the doctors can now arrange a swap in a similar way to how it takes place today.
-The github code for the front end, Ethereum interface and smart contracts
+
++ The github code is available here: Website - APIs - Smart Contract
+
+
 
 
 # **Result**
