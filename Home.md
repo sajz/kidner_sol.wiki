@@ -45,7 +45,7 @@ _Example : birth_date, bloodtype and antigens._
 
 #### Success! It's on the Blockchain
 
-At the end of the process, the certificate is issued and can be found at its **address **on the **Ethereum blockchain**. 
+At the end of the process, the certificate is issued and can be found at its **address** on the **Ethereum blockchain**. 
 **[Alvin Roth](http://www.amazon.co.uk/Who-Gets-What-Hidden-Matchmaking/dp/000752076X)** says that private hospitals in the US sometimes keep _easy-to-match_ recipients off the national kidney database to prevent having to share income with another hospital where another kidney pair attend. This is from a patient perspective really absud because these "easy-to-match" recipients will now have to wait for this match that benefit to hospital.
 
 It is important to prevent those inequities and to aim at **more fairness** and **more efficiency** for all.
