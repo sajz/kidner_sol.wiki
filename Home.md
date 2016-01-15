@@ -44,6 +44,7 @@ _Example : birth_date, bloodtype and antigens._
 add image 1
 
 #### Success! It's on the Blockchain
+
 At the end of the process, the certificate is issued and can be found at its **address **on the **Ethereum blockchain**. 
 **[Alvin Roth](http://www.amazon.co.uk/Who-Gets-What-Hidden-Matchmaking/dp/000752076X)** says that private hospitals in the US sometimes keep _easy-to-match_ recipients off the national kidney database to prevent having to share income with another hospital where another kidney pair attend. This is from a patient perspective really absud because these "easy-to-match" recipients will now have to wait for this match that benefit to hospital.
 
@@ -55,12 +56,16 @@ add image 2
 
 ## **Back End & Blockchain**
 
+We used [Ethereum](https://www.ethereum.org/) platform for the blockchain infrastructure because of the smart contracts that can be run on it.
+
 The doctor, recipient and donor information is encrypted on the doctor's desktop computer (in the hospital).
 **All the medical information that enters the Blockchain is heavily encrypted**.
 It makes it **impossible** for a person to look at the Certificate's data on the blockchain and understand what it means (bloodtype, antigens etc.) _while_ making it **possible **for our **Smart Contract to find matches**! 
 No third party accesses to the data, there is no **jumping the queue **or anything. 
 The process is automated and autonomously done by the matching algorithm.
 This "trick" is allowed by **cryptographic encryption techniques**.
+
+
 
 add image 3
 
@@ -80,16 +85,18 @@ Once the match is found by the matching algorithm, the news is shared with the D
 This way the doctors can call or email each other and arrange a swap in a very similar way to how it takes place today.
 
 
-+ The github code is available here: Website - APIs - Smart Contract
-
++ The github code is available here: [Website](https://github.com/blockchain-kidneys/website) - [API](https://github.com/blockchain-kidneys/rest-api) - [Smart Contract](https://github.com/scamallach/kidner_sol/tree/master/CertificateLedger)
 
 
 
 # **Result**
 
-In a weekend hackathon we learned enough Ethereum tech to  make a proof of concept of how to add kidney pairs to a blockchain. And run a comparison contract over encrypted private data on the blockchain.
+In a weekend we learned enough on Ethereum to make a **proof of concept** on how to add data to a blockchain in a secure way and run a matching algorithm with a Smart Contract. 
 
-The aim of this is to allow the pool of potential matches to be increased. Including across borders in a way that does not require trust in a centralised authority.
+For the solution to be efficient and **show its full potential**, a **bootstrap stage** is mandatory which is why we want to **work on the topic with hospitals** in a crossborder fashion and include the Doctors and Patient with kidney disease in the thinking process.
+
+**In fact, the more hospitals are in the network, the more decentralized the blockchain will be, the more large the kidney pair pool will be and the more matches we will find! It is totally a virtuous circle.**
+
 
 There was a nice writeup about our app in the Dublin Globe "Block Party: Europe’s Biggest Blockchain Hackathon" <a href="http://www.dublinglobe.com/ecosystem/block-party-dublins-blockchain-bonanza">[See Here]</a>.
 
