@@ -1,4 +1,4 @@
-# ** Kidner Solution**
+# Kidner Solution
 ***
 
 
