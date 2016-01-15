@@ -51,7 +51,7 @@ At the end of the process, the certificate is issued and can be found at its **a
 It is important to prevent those inequities and to aim at **more fairness** and **more efficiency** for all.
 It is what Kidner is about.
 
-add image 2
+<a href="http://uprapide.com/image/1070070-2-screen-confirm" target="_blank"><img src="http://uprapide.com/images/invite/2-screen-confirm.png" border="0" alt="Image hébergée par http://uprapide.com/" /></a>
 
 
 ## **Back End & Blockchain**
@@ -65,9 +65,7 @@ No third party accesses to the data, there is no **jumping the queue **or anythi
 The process is automated and autonomously done by the matching algorithm.
 This "trick" is allowed by **cryptographic encryption techniques**.
 
-
-
-add image 3
+<a href="http://uprapide.com/image/1070071-3-searchp" target="_blank"><img src="http://uprapide.com/images/invite/3-searchp.png" border="0" alt="Image hébergée par http://uprapide.com/" /></a>
 
 #### The Matching Algorithm
 Our Smart Contract is able to do the comparison between 2 encrypted certificates to see if they match.
@@ -78,7 +76,7 @@ It gives people a **non-repudiable proof **that their file was there before anot
 Also they have a real **knowledge **of what is going on with their file. They can ask their doctor to launch a "search for a match" and if the answer is Yes, there is no way (for the hospital or anyone) to claim the opposit statement, and if it's No, then the patient know that he will have to wait for a **real reason** (not for the benefit of others). 
 The Blockchain doesn't lie.
 
-add image 4
+<a href="http://uprapide.com/image/1070072-4-result" target="_blank"><img src="http://uprapide.com/images/invite/4-result.png" border="0" alt="Image hébergée par http://uprapide.com/" /></a>
 
 #### Last step -> Disclosure
 Once the match is found by the matching algorithm, the news is shared with the Doctor of each pair (let's say Alice&Bob DoctorX on one hand, and Carol&Dave DoctorY on the other hand) and contact details are given.
