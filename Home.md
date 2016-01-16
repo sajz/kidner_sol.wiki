@@ -99,7 +99,7 @@ If we have more **hospitals** in the network we will have a more **decentralized
 
 There was an article about our project in the **Dublin Globe**: "Block Party: Europe’s Biggest Blockchain Hackathon" <a href="http://www.dublinglobe.com/ecosystem/block-party-dublins-blockchain-bonanza">[See Here]</a>.
 
-You can also join the **group linkedin**of the Kidner Project -> [here](https://www.linkedin.com/grps/Kidner-8436133/about?).
+You can also join the **group linkedin** of the Kidner Project -> [here](https://www.linkedin.com/grps/Kidner-8436133/about?).
 You will find all the **team members** here:
 *     [Marius Avram](https://www.linkedin.com/profile/view?id=AAgAAA5ad5IBqY9JVXPxsJmHXYpBiqPP-MU5GdU&authType=name&authToken=s59d&goback=%2Eanb_8436133_*2_*1_*1_*1_*1_*1)
 *     [David Curran](http://www.linkedin.com/profile/view?id=AAUAAADK6k4BCcppC2XWJhL3IFLftLnC82R_jzM&trk=groups-post-b-liker)
