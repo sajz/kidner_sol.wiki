@@ -13,7 +13,7 @@ However, Carol and Bob are a match and Alice and Dave too! **Each pair can help 
 
 # **The Importance**
 
-Being on **dialysis is terrible **and **expensive**.About **60 billion** is spent in the US each year on kidney healthcare. 28% of Medicares budget. **[Take a look at these striking [numbers](http://mcdermott.house.gov/index.php?option=com_content&view=article&id=381&Itemid=62)]**
+Being on **dialysis is terrible** and **expensive**.About **60 billion** is spent in the US each year on kidney healthcare. 28% of Medicares budget. **[Take a look at these striking [numbers](http://mcdermott.house.gov/index.php?option=com_content&view=article&id=381&Itemid=62)]**
 101 thousand Americans are on the transplant list with around **20 dying per day** because they do not get a transplant. **Transplants are overall much cheaper than ongoing dialysis.**
 That is _just_ the US, but it is a **real worldwide problem**. And the US is one of the better countries at it.
 
