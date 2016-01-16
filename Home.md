@@ -93,14 +93,14 @@ In a weekend we learned enough on Ethereum to make a **proof of concept** on how
 
 For the solution to be efficient and **show its full potential**, a **bootstrap stage** is mandatory which is why we want to **work on the topic with hospitals** in a crossborder fashion and include the Doctors and Patients with kidney disease in the thinking process.
 
-**In fact, it is a virtuous circle !**
+**In fact, it is a virtuous circle.**
 If we have more **hospitals** in the network we will have a more **decentralized blockchain**, also we will build a **larger kidney pairs pool** and we will be able to **find more matches**!
 
 
-There was a nice article about our project in the **Dublin Globe**: "Block Party: Europe’s Biggest Blockchain Hackathon" <a href="http://www.dublinglobe.com/ecosystem/block-party-dublins-blockchain-bonanza">[See Here]</a>.
+There was an article about our project in the **Dublin Globe**: "Block Party: Europe’s Biggest Blockchain Hackathon" <a href="http://www.dublinglobe.com/ecosystem/block-party-dublins-blockchain-bonanza">[See Here]</a>.
 
 You can also join the **group linkedin**of the Kidner Project -> [here](https://www.linkedin.com/grps/Kidner-8436133/about?).
-You will find all the **team members**:
+You will find all the **team members** here:
 *     [Marius Avram](https://www.linkedin.com/profile/view?id=AAgAAA5ad5IBqY9JVXPxsJmHXYpBiqPP-MU5GdU&authType=name&authToken=s59d&goback=%2Eanb_8436133_*2_*1_*1_*1_*1_*1)
 *     [David Curran](http://www.linkedin.com/profile/view?id=AAUAAADK6k4BCcppC2XWJhL3IFLftLnC82R_jzM&trk=groups-post-b-liker)
 *     [Maurício Ferreira da Silva](https://www.linkedin.com/profile/view?id=AAgAABSdJp0B0IlAEWU772JbHC8NQ4k7L4o1Hh4&authType=name&authToken=dvPw&goback=%2Eanb_8436133_*2_*1_*1_*1_*1_*1)
