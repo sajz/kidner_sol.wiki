@@ -61,7 +61,7 @@ We used [Ethereum](https://www.ethereum.org/) platform for the blockchain infras
 The doctor, recipient and donor information is encrypted on the doctor's desktop computer (in the hospital).
 **All the medical information that enters the Blockchain is heavily encrypted**.
 It makes it **impossible** for a person to look at the Certificate's data on the blockchain and understand what it means (bloodtype, antigens etc.) _while_ making it **possible** for our **Smart Contract to find matches**! 
-No third party accesses to the data, there is no **jumping the queue** or anything. 
+No third party has access to the data, there is no **jumping the queue** or anything. 
 The process is automated and autonomously done by the matching algorithm.
 This "trick" is allowed by **cryptographic encryption techniques**.
 
