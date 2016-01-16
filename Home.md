@@ -20,7 +20,7 @@ That is _just_ the US, but it is a **real worldwide problem**. And the US is one
 # **The Blockchain**
 
 Dublin hosted the first european [Blockchain Hackathon](https://blockchain-hackathon.com/)! 
-We decided to form a team around the idea of a **Kidney Pair Exchange Pool** that was brought by one of us (@DavidCurran). Enough people understood that this was designed to be an **altruistic system **and the idea got enough support to form a motivated team around it.
+We decided to form a team around the idea of a **Kidney Pair Exchange Pool** that was brought by one of us (@DavidCurran). Enough people understood that this was designed to be an **altruistic system** and the idea got enough support to form a motivated team around it.
 
 The blockchain is a distributed database with **[no central authority](http://www.economist.com/news/leaders/21677198-technology-behind-bitcoin-could-transform-how-economy-works-trust-machine)**. Past blocks in the chain cannot be modified: when something is stored on the blockchain, it stays there **forever**. 
 The **front end** and **blockchain smart contracts** described below were developed by our team over the course of this weekend.
