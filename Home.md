@@ -13,7 +13,7 @@ However, Carol and Bob are a match and Alice and Dave too! **Each pair can help 
 
 # **The Importance**
 
-Being on **dialysis is terrible** and **expensive**.About **60 billion** is spent in the US each year on kidney healthcare. 28% of Medicares budget. **[Take a look at these striking [numbers](http://mcdermott.house.gov/index.php?option=com_content&view=article&id=381&Itemid=62)]**
+Being on **dialysis is terrible** and **expensive**.About **60 billion** is spent in the US each year on kidney healthcare. 28% of Medicares budget. **Take a look at these striking [numbers](http://mcdermott.house.gov/index.php?option=com_content&view=article&id=381&Itemid=62).**
 101 thousand Americans are on the transplant list with around **20 dying per day** because they do not get a transplant. **Transplants are overall much cheaper than ongoing dialysis.**
 That is _just_ the US, but it is a **real worldwide problem**. And the US is one of the better countries at it.
 
@@ -46,7 +46,7 @@ _Example : birth_date, bloodtype and antigens._
 #### Success! It's on the Blockchain
 
 At the end of the process, the certificate is issued and can be found at its **address** on the **Ethereum blockchain**. 
-**[Alvin Roth](http://www.amazon.co.uk/Who-Gets-What-Hidden-Matchmaking/dp/000752076X)** says that private hospitals in the US sometimes keep _easy-to-match_ recipients off the national kidney database to prevent having to share income with another hospital where another kidney pair attend. This is from a patient perspective really absud because these "easy-to-match" recipients will now have to wait for this match that benefit to hospital.
+**[Alvin Roth](http://www.amazon.co.uk/Who-Gets-What-Hidden-Matchmaking/dp/000752076X)** says that private hospitals in the US sometimes keep _easy-to-match_ recipients off the national kidney database to prevent having to share income with another hospital where another kidney pair attend. This is from a patient perspective really absurd because these "easy-to-match" recipients will now have to wait for this match that benefit to hospital.
 
 It is important to prevent those inequities and to aim at **more fairness** and **more efficiency** for all.
 It is what Kidner is about.
